@@ -64,5 +64,5 @@ app.get("/api/users", (req, res) => {
 
 // Server Run
 app.listen(3000, () => {
-  console.log("Server working");
+  console.log("Server running");
 });
